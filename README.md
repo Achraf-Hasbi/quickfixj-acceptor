@@ -1,7 +1,7 @@
 # ⚡ FIX Acceptor · Java + Spring Boot + QuickFIX/J
 
 This repo shows how to spin up a **FIX Acceptor** using **Java 21**, **Spring Boot 3.5.5**, and **QuickFIX/J**.  
-It’s part of the series _“Building a Trading System with Java and Spring Boot”_ → check the [Medium tutorial](https://medium.com/@achrafhasbi_44380/fix-protocol-building-a-trading-system-using-java-and-spring-boot-part-1-a76254a5f937).
+It’s part of the series _“Building a Trading System with Java and Spring Boot”_ → check the [Medium tutorial](https://medium.com/@achrafhasbi/fix-protocol-building-a-trading-system-using-java-and-spring-boot-part-1-a76254a5f937.
 
 The Acceptor handles receiving & sending messages to an Initiator.
 
